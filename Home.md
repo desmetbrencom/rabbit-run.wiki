@@ -1,4 +1,4 @@
-Capuchin VR Privacy Policy
+Rabbit run Privacy Policy
 
 1. Understanding
 2. The Data we collect
@@ -14,17 +14,17 @@ Capuchin VR Privacy Policy
 2. The Data we collect
 
 A. Hardware ID
- Your Hardware ID is collected to be sent to Playfab and used to login to your Playfab/Capuchin VR Account
+ Your Hardware ID is collected to be sent to Playfab and used to login to your Playfab/rabbit run Account
 
 B. IP Address
- Your IP address is saved in your Playfab/Capuchin VR account
+ Your IP address is saved in your Playfab/Rabbit run account
 
 3. Why or what we use this data for
 
 We use the given information for 2 different reasons. These ways are to login to your given account and for moderation purposes such as banning.
 
 A. IP Address
- Remembering the mention we made in 2A, your IP address is saved in your Playfab/Capuchin VR account, and is only used for for IP bans in-game
+ Remembering the mention we made in 2A, your IP address is saved in your Playfab/rabbit run account, and is only used for for IP bans in-game
 
 B. Other services we use
  We cannot control what the other services we use do. If you want to read more on these services, go to these provided links:
